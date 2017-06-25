@@ -12,14 +12,14 @@ Enter a package name into the **Bundle Identifier** field (for example, com.your
    * Set the Minimum API Level drop-down menu to [Daydream] "Android 7.0 'Nougat' (API level 24)" or [Cardboard] "Android 4.4 'Kit Kat' (API level 19)" as appropriate.
 
 # iPhone and iPod touch (iOS)
-1. Open up the Build Settings by going to File > Build Settings.
-2. Select iOS under Platform. After selecting iOS, click the Switch Platform button.
-3. Click Player Settings to open the PlayerSettings panel in the Inspector.
-4. In PlayerSettings, at the bottom under Settings for iOS, click Resolution and Presentation to expand that panel. Set the Default Orientation to Auto Rotation, and then uncheck all of the Allowed Orientations for Auto Rotation except for Landscape Left.
+1. Open up the Build Settings by going to **File > Build Settings**.
+2. Select **iOS** under **Platform**. After selecting iOS, click the **Switch Platform** button.
+3. Click **Player Settings** to open the PlayerSettings panel in the Inspector.
+4. In PlayerSettings, at the bottom under Settings for iOS, click **Resolution and Presentation** to expand that panel. Set the **Default Orientation** to **Auto Rotation**, and then uncheck all of the **Allowed Orientations for Auto Rotation** except for **Landscape Left**.
 ![](https://developers.google.com/vr/images/unity/auto-rotate.png)
 
-5. Click Other Settings to expand that panel and find the Bundle Identifier field. Enter a valid package name for your application (such as com.mycompany.cardboarddemo) that follows the naming rules for Java packages and/or .Net namespaces. Typically this is of the form: com.[yourcompany].[appname]
-6. Plug in your iOS device via USB, and click Build and Run.
+5. Click **Other Settings** to expand that panel and find the **Bundle Identifier** field. Enter a valid package name for your application (such as com.dma.YourNameVR) Typically this is of the form: com.[yourcompany].[appname]
+6. Plug in your iOS device via USB, and click **Build and Run**.
 
 # Test it out!
 ## (Optional) Load and preview the demo scene
