@@ -18,8 +18,9 @@ Enter a package name into the **Bundle Identifier** field (for example, com.your
 4. In PlayerSettings, at the bottom under Settings for iOS, click **Resolution and Presentation** to expand that panel. Set the **Default Orientation** to **Auto Rotation**, and then uncheck all of the **Allowed Orientations for Auto Rotation** except for **Landscape Left**.
 ![](https://developers.google.com/vr/images/unity/auto-rotate.png)
 
-5. Click **Other Settings** to expand that panel and find the **Bundle Identifier** field. Enter a valid package name for your application (such as com.dma.YourNameVR) Typically this is of the form: com.[yourcompany].[appname]
-6. Plug in your iOS device via USB, and click **Build and Run**.
+5. Click **Other Settings** to expand that panel and choose the "Virtual Reality Supported". Under the "Virtual Reality SDKs" box, click the + sign and choose "Cardboard".
+6. Find the **Bundle Identifier** field. Enter a valid package name for your application (such as com.dma.YourNameVR) Typically this is of the form: com.[yourcompany].[appname]
+7. Plug in your iOS device via USB, and click **Build and Run**.
 
 # Test it out!
 ## (Optional) Load and preview the demo scene
